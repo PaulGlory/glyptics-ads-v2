@@ -1,0 +1,16 @@
+{
+  "name": "glyptics-ads-v2",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Glyptics Ads V2: free-first Meta advertising management with guarded automation",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250101.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

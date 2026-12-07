@@ -1,0 +1,10 @@
+name = "glyptics-ads-v2"
+main = "apps/worker-api/src/index.ts"
+compatibility_date = "2026-12-01"
+
+# Create the database yourself, then paste its id here:  npx wrangler d1 create glyptics-ads
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "glyptics-ads"
+# database_id = "PASTE_ID_HERE"
+# migrations_dir = "migrations"
